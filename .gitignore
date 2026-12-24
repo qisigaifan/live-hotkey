@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 构建产物（可执行文件走 GitHub Releases）
+build/
+dist/
+*.tmp
+
+# 个人配置与日志
+config.json
+*.log
+
+# 调试 / 个人工具产物（不随仓库分发）
+tools/procmon/
+tools/*.txt
+tools/autostart_test.py
+tools/clean_wucache.ps1
+tools/cleanmgr_64.ps1
+tools/parse_check.ps1
+
+# 已废弃的旧版打包配置
+视频号快捷键*.spec
+卸载视频号快捷键.spec
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
